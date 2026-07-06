@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+
+# next.js build output
+/.next/
+/out/
+
+# next-pwa generates these into public/ at build time — not source
+/public/sw.js
+/public/workbox-*.js
+/public/worker-*.js
+/public/fallback-*.js
+/public/sw.js.map
+/public/workbox-*.js.map
+
+# misc
+.DS_Store
+*.pem
+.env*.local
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
